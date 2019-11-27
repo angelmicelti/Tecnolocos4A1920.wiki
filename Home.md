@@ -10,3 +10,26 @@
 * ### [Grupo 6](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-6)
 
 ---
+
+## Enlaces a las páginas individuales:
+
+* Carmona Vargas, Juan
+* Caro Pizarro, Eva
+* Carranza González, Hugo
+* Contreras Soldado, Conrado
+* De la Mata Fernández, Raúl
+* Fernández Meléndez, Ana
+* Gallego Álvarez, María
+* Gallego Álvarez, Mercedes
+* García Durán, Ana
+* Gómez Sepúlveda, Alejandra
+* López Sánchez, María Villadiego
+* Luque Pozo, Andrea
+* Prieto García, Erika
+* Rodríguez Cantillo, José Antonio
+* Sánchez Meléndez, Pedro
+* Sarmiento Cruz, Ricardo
+* Sojo Naranjo, Francisco Javier
+* Soldado Carmona, José Julio
+
+---
