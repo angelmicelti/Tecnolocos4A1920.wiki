@@ -1,8 +1,9 @@
 # Página de Pedro Sánchez Meléndez 
 
-## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-3)
+## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-1)
 ## Instalaciones
 
 
 [Apuntes de Instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
 ## Electrónica
+[Apuntes de Electrónica](https://angelmicelti.github.io/4ESO/EAN/index.html)
