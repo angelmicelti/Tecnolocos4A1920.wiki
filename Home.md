@@ -20,7 +20,7 @@
 * De la Mata Fernández, Raúl
 * Fernández Meléndez, Ana
 * Gallego Álvarez, María
-* Gallego Álvarez, Mercedes
+* Gallego Álvarez, Mercedes[https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Gallego-%C3%81lvarez-Mercedes]
 * García Durán, Ana
 * Gómez Sepúlveda, Alejandra
 * López Sánchez, María Villadiego
