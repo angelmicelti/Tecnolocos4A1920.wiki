@@ -28,7 +28,7 @@
 * Prieto García, Erika
 * Rodríguez Cantillo, José Antonio
 * Sánchez Meléndez, Pedro
-* Sarmiento Cruz, Ricardo
+* [Sarmiento Cruz, Ricardo](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Sarmiento-Cruz,-Ricardo)
 * Sojo Naranjo, Francisco Javier
 * Soldado Carmona, José Julio
 
