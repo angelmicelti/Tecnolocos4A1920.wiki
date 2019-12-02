@@ -1,4 +1,6 @@
 # Página de Alejandra de Tecnología
 ## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-1)
 ## Instalaciones
-## Electrónica
+
+[Apuntes de Instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
+## Electrónica       
