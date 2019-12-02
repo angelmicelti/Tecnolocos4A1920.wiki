@@ -20,13 +20,13 @@
 * De la Mata Fernández, Raúl
 * Fernández Meléndez, Ana
 * Gallego Álvarez, María
-* Gallego Álvarez, Mercedes
+* [Gallego Álvarez, Mercedes](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Gallego-%C3%81lvarez-Mercedes)
 * García Durán, Ana
 * [Gómez Sepúlveda, Alejandra](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/G%C3%B3mez-Sep%C3%BAlveda,-Alejandra)
 * [López Sánchez, María Villadiego](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/L%C3%B3pez-S%C3%A1nchez,-Mariv%C3%AD)
 * Luque Pozo, Andrea
 * [Prieto García, Erika](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Prieto-Garc%C3%ADa,-%C3%89rika)
-* [Rodríguez Cantillo, José Antonio](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Rodr%C3%ADguez-Cantillo,-Jos%C3%A9-Antonio)
+* Rodríguez Cantillo, José Antonio
 * Sánchez Meléndez, Pedro
 * [Sarmiento Cruz, Ricardo](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Sarmiento-Cruz,-Ricardo)
 * Sojo Naranjo, Francisco Javier
