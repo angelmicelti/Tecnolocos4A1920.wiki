@@ -22,7 +22,7 @@
 * Gallego Álvarez, María
 * Gallego Álvarez, Mercedes
 * García Durán, Ana
-* Gómez Sepúlveda, Alejandra
+* [Gómez Sepúlveda, Alejandra](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/G%C3%B3mez-Sep%C3%BAlveda,-Alejandra)
 * [López Sánchez, María Villadiego](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/L%C3%B3pez-S%C3%A1nchez,-Mariv%C3%AD)
 * Luque Pozo, Andrea
 * Prieto García, Erika
