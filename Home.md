@@ -23,7 +23,7 @@
 * Gallego Álvarez, Mercedes
 * García Durán, Ana
 * Gómez Sepúlveda, Alejandra
-* López Sánchez, María Villadiego
+* [López Sánchez, María Villadiego](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/L%C3%B3pez-S%C3%A1nchez,-Mariv%C3%AD)
 * Luque Pozo, Andrea
 * Prieto García, Erika
 * Rodríguez Cantillo, José Antonio
