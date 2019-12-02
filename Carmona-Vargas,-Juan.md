@@ -5,5 +5,5 @@
 ## _Electrónica_
 [Apuntes de electrónica analógica](https://angelmicelti.github.io/4ESO/EAN/index.html)
 
-J.A: Hola Juan, soy tu mama. Recoje los trapos ke va a llover
+J.A: Hola Juan, soy tu mama. Recoje los trapos ke va a llover  
 J: Ya voy mamña, no me pegues!
