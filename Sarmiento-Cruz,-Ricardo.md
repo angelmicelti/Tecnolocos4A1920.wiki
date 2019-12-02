@@ -3,4 +3,6 @@
 ## Instalaciones
 
 [Apuntes de instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
-## [Electrónica](https://angelmicelti.github.io/4ESO/EAN/index.html)
+## Electronica
+
+[Apuntes de electrónica analógica](https://angelmicelti.github.io/4ESO/EAN/index.html)
