@@ -1,3 +1,1 @@
-# Página de Ricardo
-## Segundo párrafo
-### Tercer párrafo
+# Página de Sarmiento Cruz, Ricardo
