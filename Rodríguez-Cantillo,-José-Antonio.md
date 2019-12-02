@@ -1,3 +1,3 @@
-# Página de José Antonio de Tecnología
+# Página de José Antonio
 ## Segundo Nivel de párrafo
 ### Tercer Nivel de párrafo
