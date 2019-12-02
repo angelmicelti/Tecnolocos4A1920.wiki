@@ -14,7 +14,7 @@
 ## Enlaces a las páginas individuales:
 
 * [Carmona Vargas, Juan](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Carmona-Vargas,-Juan)
-* Caro Pizarro, Eva
+* [Caro Pizarro, Eva](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Caro-Pizarro,-Eva)
 * Carranza González, Hugo
 * [Contreras Soldado, Conrado](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Contreras-Soldado,-Conrado)
 * De la Mata Fernández, Raúl
