@@ -5,4 +5,4 @@
 
 
 [Apuntes de Instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
-## [Electrónica](https://angelmicelti.github.io/4ESO/EAN/index.html)
+## Electrónica
