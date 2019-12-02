@@ -2,4 +2,6 @@
 
 ## Proyecto
 ## Instalaciones
+
+[Apuntes de instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
 ## Electrónica
