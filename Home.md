@@ -16,14 +16,14 @@
 * [Carmona Vargas, Juan](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Carmona-Vargas,-Juan)
 * Caro Pizarro, Eva
 * Carranza González, Hugo
-* Contreras Soldado, Conrado
+* [Contreras Soldado, Conrado](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Contreras-Soldado,-Conrado)
 * De la Mata Fernández, Raúl
 * Fernández Meléndez, Ana
 * Gallego Álvarez, María
 * Gallego Álvarez, Mercedes
 * García Durán, Ana
 * Gómez Sepúlveda, Alejandra
-* [López Sánchez, María Villadiego](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/L%C3%B3pez-S%C3%A1nchez,-Mariv%C3%ADhttps://github.com/angelmicelti/Tecnolocos4A1920/wiki/L%C3%B3pez-S%C3%A1nchez,-Mariv%C3%AD
+* López Sánchez, María Villadiego
 * Luque Pozo, Andrea
 * Prieto García, Erika
 * Rodríguez Cantillo, José Antonio
