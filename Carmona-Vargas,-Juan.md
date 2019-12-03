@@ -4,19 +4,14 @@
 [Apuntes de instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
 ## _Electrónica_
 [Apuntes de electrónica analógica](https://angelmicelti.github.io/4ESO/EAN/index.html)
-
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 ### PRUEBAS
 
 
