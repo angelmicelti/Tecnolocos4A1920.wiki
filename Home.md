@@ -27,7 +27,7 @@
 * Luque Pozo, Andrea
 * [Prieto García, Erika](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Prieto-Garc%C3%ADa,-%C3%89rika)
 * [Rodríguez Cantillo, José Antonio](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Rodr%C3%ADguez-Cantillo,-Jos%C3%A9-Antonio)
-* Sánchez Meléndez, Pedro
+* [Sánchez Meléndez, Pedro](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/S%C3%A1nchez-Mel%C3%A9ndez,-Pedro)
 * [Sarmiento Cruz, Ricardo](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Sarmiento-Cruz,-Ricardo)
 * Sojo Naranjo, Francisco Javier
 * Soldado Carmona, José Julio
