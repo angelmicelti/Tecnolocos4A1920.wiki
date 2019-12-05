@@ -2,7 +2,7 @@
 
 ## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-1)
 ![Plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/LSM/TareaQCAD1_Mariv%C3%AD.png "Plano de planta")
-![Plano de las paredes]
+![Plano de las paredes](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/LSM/TareaQCAD2_Mariv%C3%AD.png "Plano de las paredes")
 ![Plano de las instalaciones eléctricas](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/LSM/TareaQCAD3_Mariv%C3%AD%20.png "Plano de las instalaciones eléctricas")
 
 ## Instalaciones
