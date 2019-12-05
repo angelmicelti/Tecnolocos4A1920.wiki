@@ -1,6 +1,8 @@
 # Página de Mariví López Sánchez
 
 ## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-1)
+![Plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/LSM/TareaQCAD1_Mariv%C3%AD.png "Plano de planta")
+
 ## Instalaciones
 
 [Apuntes Tecnología](https://angelmicelti.github.io/4ESO/INS/index.html)
