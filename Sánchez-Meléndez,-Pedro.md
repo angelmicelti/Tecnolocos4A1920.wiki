@@ -1,6 +1,8 @@
 # Página de Pedro Sánchez Meléndez 
 
 ## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-1)
+¡[Plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/ADT/TareaQCAD1_%C3%81ngel.png "plano de planta")
+
 ## Instalaciones
 
 
