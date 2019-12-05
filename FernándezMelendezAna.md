@@ -1,6 +1,8 @@
 # página de  Fernández Meléndez Ana 
 ## proyecto
 
-![Plano de planta](
+![Plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/FMA/tareaQCAD1_Ana%20Fernandez.png ``Plano de planta´´)
+
+
 ## instalaciones 
 ## electrónica
