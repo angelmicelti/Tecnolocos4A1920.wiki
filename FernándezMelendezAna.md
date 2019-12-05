@@ -2,7 +2,7 @@
 ## proyecto
 
 ![Plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/FMA/tareaQCAD1_Ana%20Fernandez.png "Plano de planta")
-
+(https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/FMA/TareaQCAD2_Ana%20Fernandez.png)
 
 ## instalaciones 
 ## electrónica
