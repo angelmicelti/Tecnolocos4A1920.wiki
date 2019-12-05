@@ -7,5 +7,3 @@
 ## Electrónica
 
 [Apuntes de Electrónica](https://angelmicelti.github.io/4ESO/EAN/index.html)
-
-### _Uhmnmnm, me gusta la caquita_
