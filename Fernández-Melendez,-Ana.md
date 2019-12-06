@@ -3,7 +3,7 @@
 
 ![Plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/FMA/tareaQCAD1_Ana%20Fernandez.png "Plano de planta")
 
-![Plano de paredes]( "Plano paredes")
+![Plano de paredes](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/FMA/tareaQCAD1_Ana%20Fernandez.png "Plano paredes")
 
 ![Plano de las instalaciones eléctricas]( "Instalación eléctrica")
 ## Instalaciones 
