@@ -1,6 +1,6 @@
 # Página de García Durán Ana
 
-## Proyecto
+## Proyecto (https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-6)
 
 
 ![plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/GDA/TareaQCAD1_%20Ana%20Garc%C3%ADa.png "Plano de planta")
