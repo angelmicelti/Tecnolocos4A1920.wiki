@@ -8,6 +8,6 @@
 ![instalación eléctrica](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/GDA/TareaQCAD3_%20Ana%20Garc%C3%ADa(TC).png "Instalación eléctrica")
 
 
-##Instalaciones
+## Instalaciones
 
 [Instalaciones en viviendas](https://angelmicelti.github.io/4ESO/INS/index.html)
