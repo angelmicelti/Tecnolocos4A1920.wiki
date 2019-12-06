@@ -7,6 +7,6 @@
 
 ![Plano de las instalaciones eléctricas](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/FMA/TareaQCAD2_Ana%20Fernandez.png "Instalación eléctrica")
 ## Instalaciones 
-[Apuntes de Tecnología]https://angelmicelti.github.io/4ESO/INS/index.html
+[Apuntes de Tecnología](https://angelmicelti.github.io/4ESO/INS/index.html)
 
 ## Electrónica
