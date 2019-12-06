@@ -21,7 +21,7 @@
 * Fernández Meléndez, Ana
 * Gallego Álvarez, María
 * [Gallego Álvarez, Mercedes](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Gallego-%C3%81lvarez-Mercedes)
-* García Durán, Ana
+* [García Durán, Ana](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Garc%C3%ADa-Dur%C3%A1n-Ana)
 * [Gómez Sepúlveda, Alejandra](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/G%C3%B3mez-Sep%C3%BAlveda,-Alejandra)
 * [López Sánchez, María Villadiego](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/L%C3%B3pez-S%C3%A1nchez,-Mariv%C3%AD)
 * Luque Pozo, Andrea
