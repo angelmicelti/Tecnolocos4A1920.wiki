@@ -1,7 +1,7 @@
 # Página de Pedro Sánchez Meléndez 
 
 ## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-1)
-
+!(https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/SMP/TareaQCAD1_Pedro.png)
 
 ## Instalaciones
 
