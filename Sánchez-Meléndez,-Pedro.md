@@ -2,8 +2,8 @@
 
 ## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-1)
 ![Plano de planta](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/SMP/TareaQCAD1_Pedro.png "Plano de planta")
-![Plano paredes](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/SMP/TareaQCAD2_Pedro.png "`Plano paredes")
-
+![Plano paredes](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/SMP/TareaQCAD2_Pedro.png "Plano paredes")
+![Plano instalaciones eléctricas](https://github.com/angelmicelti/Tecnolocos4A1920/blob/master/wiki/SMP/TareaQCAD3_Pedro.png "Plano instalaciones eléctricas")
 
 ## Instalaciones
 
