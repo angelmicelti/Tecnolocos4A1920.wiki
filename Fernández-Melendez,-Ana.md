@@ -10,3 +10,4 @@
 [Apuntes de Tecnología](https://angelmicelti.github.io/4ESO/INS/index.html)
 
 ## Electrónica
+[Apuntes de electrónica analógica]
