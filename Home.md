@@ -30,6 +30,6 @@
 * [Sánchez Meléndez, Pedro](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/S%C3%A1nchez-Mel%C3%A9ndez,-Pedro)
 * [Sarmiento Cruz, Ricardo](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Sarmiento-Cruz,-Ricardo)
 * Sojo Naranjo, Francisco Javier
-* Soldado Carmona, José Julio
+* [Soldado Carmona, José Julio](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Soldado-Carmona,-Jos%C3%A9-Julio)
 
 ---
