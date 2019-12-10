@@ -1,6 +1,6 @@
 # **Página de Carmona Vargas, Juan**
 ## [_Proyecto_](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-6)  
-![Plano de casa](https://drive.google.com/file/d/16jB-9XQ1woGpFEQiwcZPBs4KISjzIrqa/view)
+![Plano de casa](https://i.imgur.com/lJ1HIsr.png)
 ## _Instalaciones_
 [Apuntes de instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
 ## _Electrónica_
