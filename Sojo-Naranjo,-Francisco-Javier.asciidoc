@@ -1,9 +1,9 @@
 # Página de Francisco Javier de tecnología
 
-## [Proyecto](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-2) 
-![Proyecto QCAD1]()
-![Proyecto QCAD2]()
-![Proyecto QCAD3]()
+## [Proyecto] (https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Grupo-2) 
+![Proyecto QCAD1] ()
+![Proyecto QCAD2] ()
+![Proyecto QCAD3] ()
 
 
 ## Instalaciones
