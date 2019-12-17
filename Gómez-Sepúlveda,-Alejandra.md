@@ -10,3 +10,7 @@
 ## Electrónica 
 
 [Apuntes de Electrónica](https://angelmicelti.github.io/4ESO/EAN/index.html)
+
+## Código para la inserción de un vídeo
+
+[![Texto que aparecerá si hay fallo](http://img.youtube.com/vi/CÓDIGO_DEL_VÍDEO/0.jpg)](http://www.youtube.com/watch?v=CÓDIGO_DEL_VÍDEO "Texto alternativo")
