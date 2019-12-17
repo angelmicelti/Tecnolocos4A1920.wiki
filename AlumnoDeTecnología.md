@@ -12,4 +12,8 @@
 
 ## Código para la inserción de un vídeo
 
-[![Conmutación hotel](http://img.youtube.com/vi/CÓDIGO_DEL_VÍDEO/0.jpg)](http://www.youtube.com/watch?v=CÓDIGO_DEL_VÍDEO "Texto alternativo")
+[![Texto que aparecerá si hay fallo](http://img.youtube.com/vi/CÓDIGO_DEL_VÍDEO/0.jpg)](http://www.youtube.com/watch?v=CÓDIGO_DEL_VÍDEO "Texto alternativo")
+
+### Ejemplo
+
+[![Conmutación hotel](http://img.youtube.com/vi/e_vKzrodp2U/0.jpg)](http://www.youtube.com/watch?v=e_vKzrodp2U "Pulsa para ver la conmutación hotel funcionando")
