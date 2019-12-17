@@ -16,4 +16,4 @@
 
 ### Ejemplo
 
-[![Conmutación hotel](http://img.youtube.com/vi/e_vKzrodp2/0.jpg)](http://www.youtube.com/watch?v=e_vKzrodp2U "Pulsa para ver la conmutación hotel funcionando")
+[![Conmutación hotel](http://img.youtube.com/vi/e_vKzrodp2U/0.jpg)](http://www.youtube.com/watch?v=e_vKzrodp2U "Pulsa para ver la conmutación hotel funcionando")
