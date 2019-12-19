@@ -3,7 +3,7 @@
 ![Plano de casa](https://i.imgur.com/mRe4CGg.png)
 ![Plano de casa](https://i.imgur.com/1tQGyYQ.png)
 ![Plano de casa](https://i.imgur.com/gGuxc6f.png)
-***  (Fotos subidas a Imgur)***	
+***  (Fotos subidas a Imgur)***  
 [Repositorio_QCAD [Imgur]](https://imgur.com/gallery/9rGBZHW)
 ## _Instalaciones_
 [Apuntes de instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
