@@ -5,7 +5,7 @@
 ![Plano de casa](https://i.imgur.com/gGuxc6f.png)
   
 
-[RepositorioImagenes_QCAD] [fotos subida a Imgur](https://imgur.com/gallery/9rGBZHW)
+[RepositorioImagenes_QCAD](https://imgur.com/gallery/9rGBZHW) [fotos subida a Imgur]
 ## _Instalaciones_
 [Apuntes de instalaciones](https://angelmicelti.github.io/4ESO/INS/index.html)
 ## _Electrónica_
