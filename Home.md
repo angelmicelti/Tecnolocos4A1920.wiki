@@ -24,7 +24,6 @@
 * [García Durán, Ana](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Garc%C3%ADa-Dur%C3%A1n-Ana)
 * [Gómez Sepúlveda, Alejandra](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/G%C3%B3mez-Sep%C3%BAlveda,-Alejandra)
 * [López Sánchez, María Villadiego](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/L%C3%B3pez-S%C3%A1nchez,-Mariv%C3%AD)
-* Luque Pozo, Andrea
 * [Prieto García, Erika](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Prieto-Garc%C3%ADa,-%C3%89rika)
 * [Rodríguez Cantillo, José Antonio](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/Rodr%C3%ADguez-Cantillo,-Jos%C3%A9-Antonio)
 * [Sánchez Meléndez, Pedro](https://github.com/angelmicelti/Tecnolocos4A1920/wiki/S%C3%A1nchez-Mel%C3%A9ndez,-Pedro)
